@@ -9,8 +9,8 @@
 - [x] 7. Inequalities
 - [ ] 8. Ratios / Percentages / Proportions
 - [x] 9. Quadratics + Parabola Graph
-- [ ] 10. Functions / Polynomials + Graph Reading
-- [ ] 11. Geometry - Triangles
+- [x] 10. Functions / Polynomials + Graph Reading
+- [x] 11. Geometry - Triangles
 - [ ] 12. Geometry - Circles
 - [ ] 13. Geometry - Area / Volume
 - [ ] 14. Data / Statistics / Probability + Charts
